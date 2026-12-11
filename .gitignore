@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# Environment variables & secrets
+.env
+*.pem
+*.key
+
+# Raw & processed social media / GIS data (excluded for data privacy & size)
+data/
+datasets/
+Raw Data/
+Processed_Data/
+models/
+*.parquet
+*.feather
+*.geojson
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qmd
+*.zip
+
+# Model checkpoints & gazetteer caches
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Jupyter / IDE / OS / Google Drive metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

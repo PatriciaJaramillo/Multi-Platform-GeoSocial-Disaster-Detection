@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or methodology in your research, please cite it using the metadata below."
+title: "Multi-Platform Geo-Social Media Analysis for Disaster Detection: A Case Study of the 2022 Navarra Wildfires"
+type: software
+authors:
+  - family-names: "Jaramillo Jimenez"
+    given-names: "Patricia"
+    affiliation: "IT:U Interdisciplinary Transformation University, Linz, Austria"
+    email: "patricia.jaramillo-jimenez@students.it-u.at"
+  - family-names: "Serbin"
+    given-names: "Evelina"
+    affiliation: "IT:U Interdisciplinary Transformation University, Linz, Austria"
+    email: "evelina.serbin@students.it-u.at"
+year: 2026
+license: MIT
+repository-code: "https://github.com/PatriciaJaramillo/Multi-Platform-GeoSocial-Disaster-Detection"
+keywords:
+  - geo-social-media
+  - wildfire-detection
+  - reddit
+  - mastodon
+  - xlm-roberta
+  - geoparsing
+  - h3-grid
+  - getis-ord-gi
+  - copernicus-ems
+  - qgis-processing
